@@ -1,5 +1,5 @@
 export const LINKS: { wallet: string; source: string | null } = {
-  wallet: "https://mywallet.nirachain.com/",
+  wallet: "https://wallet.nirachain.com/",
   source: null as string | null, // the node software's public repo, once there is one
 };
 
